@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+ 
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+        }
+        
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        background-color: #090e13;
+        color: #f5f6f7;
+        line-height: 1.6;
+    }
+
+    nav {
+        background: #87bee2;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        position: fixed;
+        width: 100%;
+    }
+    
+    nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #0e0e0f;
+    }
+
+    .hero {
+        height: 100vh;
+        background: linear-gradient(#56555580, rgba(0,0,0,0.5)),
+            url('assets/img/foto3.jpeg') no-repeat center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hero button {
+        margin-top: 20px;
+        padding: 12px 30px;
+        background: hwb(180 96% 3%);
+        color: #070606;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+
+    section {
+        padding: 80px 20px;
+        text-align: center;
+        background: #87bee2;
+        color: #090303;
+    }
+
+    section:nth-of-type(even) {
+        background: #87bee2;
+    }
+        
+    .cta-button {
+        background-color: #3498db;
+        color: #ffffff;
+        padding: 12px 25px;
+        border-radius: 25px;
+        cursor: pointer;
+    }
+
+    .profile-container {
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        align-items: center;
+    }
+        
+    .profile-card {
+        background: hsl(180, 7%, 97%);
+        border-radius: 15px;
+        padding: 30px;
+        display: flex;
+        gap: 50px; 
+        max-width: 800px;
+        width: 100%;
+        align-items: center;
+    }
+
+    .info {
+        margin-left: 20px;
+        text-align: left;
+    }
+    
+    .profile-picture img {
+        width: 120px;
+        height: 120px;
+        border-radius: 70%;
+        object-fit: cover;
+    }
+        
+    .social-links a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #080808;
+        text-decoration: none;
+        margin: 6px 0;
+    }
+        
+    .social-links a:hover {
+        color: hsl(54, 100%, 55%);
+    }
+        
+    .social-links i,
+    .contact-social i {
+        font-size: 20px;
+        min-width: 25px;
+        transition: transform 0.2s ease;
+    }
+        
+    .fa-instagram {
+        color: #E1306C;
+    }
+
+    .fa-facebook-f {
+        color: #1877F2;
+    }
+
+    .cv-box {
+        width: 500px;
+        max-width: 90%;
+        background: #87bee2;
+        color: black;
+        padding: 30px;
+        border-radius: 15px;
+        position: relative;
+    }
+
+    .foto {
+        width: 100px;
+        border-radius: 50%;
+    }
+
+    .isi {
+        text-align: left;
+        margin-top: 10px;
+    }
+
+    .isi ul {
+        padding-left: 20px;
+        list-style-position: inside;
+    }
+
+    .isi h4 {
+        border-bottom: 2px solid black;
+        margin-top: 10px;
+    }
+
+        .contact-social p {
+            display: flex;
+            justify-content: center;
+        }
+
+        input[type="checkbox"] {
+            display: none;
+        }
+        
+        .popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            backdrop-filter: blur(5px);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        
+        #cv1:checked ~ .cv1,
+        #cv2:checked ~ .cv2,
+        #cv3:checked ~ .cv3 {
+            display: flex;
+        }
+        
+        .close {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div><b>Portfolio</b></div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+<div class="hero">
+    <div>
+        <h1>WELCOME TO OUR PORTFOLIO</h1>
+        <a href="#about"><button>START</button></a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>Tentang Kami</h1>
+    <div class="profile-container">
+        <div class="profile-card">
+            <div class="profile-picture">
+                <img src="assets/img/ona.png">
+            </div>
+            <div class="profile-info">
+                <h1>Viona Kolatfeka</h1>
+                <h3>Kontak Saya</h3>
+                <div class="social-links">
+                <a href="https://www.instagram.com/ona_kltvka">
+                    <i class="fab fa-instagram"></i> ona_kltvka</a>
+                <a href="https://www.facebook.com/ona.kltvka">
+                    <i class="fab fa-facebook-f"></i> ona.kltvka</a>
+                </div>
+            </div>
+             <label for="cv1" class="cta-button">My CV</label>
+        </div>
+        <div class="profile-card">
+            <div class="profile-picture">
+                <img src="assets/img/remon.png">
+            </div>
+            <div class="profile-info">
+                <h1>Remon Walalayo</h1>
+                <h3>Kontak Saya</h3>
+                <div class="social-links">
+                <a href="https://www.instagram.com/ellstar_22">
+                    <i class="fab fa-instagram"></i> ellstar_22</a>
+                <a href="https://www.facebook.com/ell.walalayo">
+                    <i class="fab fa-facebook-f"></i> ell.walalayo</a>
+                </div>
+            </div>
+             <label for="cv2" class="cta-button">My CV</label>
+        </div>
+        <div class="profile-card">
+            <div class="profile-picture">
+                <img src="assets/img/tasya.png">
+            </div>
+            <div class="profile-info">
+                <h1>Anastasya Oraile</h1>
+                <h3>Kontak Saya</h3>
+                <div class="social-links">
+                <a href="https://www.instagram.com/tasya17307?igsh=dTg2b3hnb3Q3Zm1o">
+                    <i class="fab fa-instagram"></i> tasya17307 </a>
+                <a href="https://www.facebook.com/profile.php?id=100089426201631">
+                    <i class="fab fa-facebook-f"></i> Anastasya</a>
+                </div>
+            </div>
+             <label for="cv3" class="cta-button">My CV</label>
+        </div>
+        
+</section>
+
+<input type="checkbox" id="cv1">
+<input type="checkbox" id="cv2">
+<input type="checkbox" id="cv3">
+
+<!-- CV 1 -->
+<div class="popup cv1">
+    <div class="cv-box">
+        <label for="cv1" class="close">X</label>
+        <img src="assets/img/ona.png" class="foto">
+        <h3>Viona Kolatfeka</h3>
+        <div class="isi">
+            <h4>Data Pribadi</h4>
+            <ul>
+                <ul>TTL : Rumoy, 16 Februari 2006</ul>
+                <ul>Email : Vionakolatfekapriskilia@gmail.com</ul>
+            </ul>
+            <h4>Pendidikan</h4>
+            <ul>
+                <li>SMA : NEGRI 18 SERAM BAGIAN TIMUR</li>
+                <li>Kuliah : IAKN Ambon</li>
+            </ul>
+            <h4>Keahlian</h4>
+            <ul>
+                <li>PhpmyAdmin</li>
+                <li>Bisa C++</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- CV 2 -->
+<div class="popup cv2">
+    <div class="cv-box">
+        <label for="cv2" class="close">X</label>
+        <img src="assets/img/remon.png" class="foto">
+        <h3>Remon Walalayo</h3>
+        <h3></h3>
+        <div class="isi">
+            <h4>Data Pribadi</h4>
+            <ul>
+                <li>TTL :  Benjina, 22 Februari 2002</li>
+                <li>Email :  walalayoellton8@gmail.com</li>
+            </ul>
+            <h4>Pendidikan</h4>
+            <ul>
+                <li>SMA : SMA NEGERI 3 TEHORU</li>
+                <li>Kuliah : IAKN AMBON</li>
+            </ul>
+            <h4>Keahlian</h4>
+            <ul>
+                <li>Css & Html dasar</li>
+                <li>Java Script</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- CV 3 -->
+<div class="popup cv3">
+    <div class="cv-box">
+        <label for="cv3" class="close">X</label>
+        <img src="assets/img/tasya.png" class="foto">
+        <h3>Anastasya Oraile</h3>
+        <div class="isi">
+            <h4>Data Pribadi</h4>
+            <ul>
+                <li>TTL : manuwery, 17 03 2006</li>
+                <li>Email : tasyaoraile380@gmail.com</li>
+            </ul>
+            <h4>Pendidikan</h4>
+            <ul>
+                <li>SMA : NEGERI 14 AMBON</li>
+                <li>Kuliah : IAKN AMBON</li>
+            </ul>
+            <h4>Keahlian</h4>
+            <ul>
+                <li>Php & Mysql</li>
+                <li>Editing Canva</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<section id="contact" class="contact-section">
+    <h1>Kontak kelompok</h1>
+    <div class="social-links">
+        <div class="contact-social">
+    <p>
+        <a href="https://www.instagram.com/pbw_kelompok8?igsh=eXU2OWFxaGFkNjk3">
+            <i class="fab fa-instagram"></i> pbw_kelompok8
+        </a>
+    </p>
+    <p>
+        <a href="https://www.facebook.com/profile.php?id=61570697842782">
+            <i class="fab fa-facebook-f"></i> CSS empay
+        </a>
+    </p>
+    <p>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kelompok8pbw@gmail.com">
+        <i class="fas fa-envelope"></i> kelompok8pbw@gmail.com
+    </a>
+</p>
+</div>
+</section>
+</body>
+</html>
